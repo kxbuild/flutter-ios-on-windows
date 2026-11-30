@@ -3,7 +3,7 @@
 中文：[README.md](README.md)
 
 <!-- video -->
-**Video**: [Bilibili](https://www.bilibili.com/video/BV1t11szmE48) · [YouTube](https://youtu.be/j_bhMn4Io14)
+**Video**: [Bilibili](https://www.bilibili.com/video/BV1t11szmE48) · [YouTube](https://youtu.be/QoDsIMYTbt4)
 <!-- /video -->
 
 **Code**: [start](start) | [final](final)
