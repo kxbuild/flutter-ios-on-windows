@@ -1,33 +1,33 @@
-# 06 布局：行与列
+# 06 Layout: Row and Column
 
-English: [README.en.md](README.en.md)
+中文：[README.zh.md](README.zh.md)
 
 <!-- video -->
-**视频**：[Bilibili](https://www.bilibili.com/video/BV1t11szmE48) · [YouTube](https://youtu.be/QoDsIMYTbt4)
+**Video**: [Bilibili](https://www.bilibili.com/video/BV1t11szmE48) · [YouTube](https://youtu.be/QoDsIMYTbt4)
 <!-- /video -->
 
-**代码**：起点 [start](start) ｜ 完成 [final](final)
+**Code**: [start](start) | [final](final)
 
-> 起点是新工程 Layouts 的默认模板。这一课做一个“头像 + 名字 + 三个数字”的资料卡。
+> The starting point is the default template of a new project, Layouts. This lesson builds a profile header: avatar, name, and three numbers.
 
-## 本课目标
+## Goals
 
-- 分清主轴（main axis）和交叉轴（cross axis）
-- 用 `mainAxisAlignment`、`crossAxisAlignment` 控制对齐
-- 用 Container 的 margin / padding / color 和 SizedBox 留出间距
-- 知道 Column 默认会占满整个高度，用 `MainAxisSize.min` 让它只占内容的高度
+- Tell the main axis and the cross axis apart
+- Align children with `mainAxisAlignment` and `crossAxisAlignment`
+- Add space with a Container's margin / padding / color and SizedBox
+- Know that a Column fills the full height by default, and use `MainAxisSize.min` to shrink it
 
-## 1 主轴与交叉轴
+## 1 Main and cross axis
 
-- **Row** 横着排，它的主轴是横的；
-- **Column** 竖着排，它的主轴是竖的；
-- `mainAxisAlignment` 管主轴方向怎么排，`crossAxisAlignment` 管另一个方向。
+- A **Row** lays children out horizontally; its main axis is horizontal;
+- a **Column** lays them out vertically; its main axis is vertical;
+- `mainAxisAlignment` controls the main axis, `crossAxisAlignment` the other one.
 
-<!-- img: axis.png — Row 和 Column 的主轴、交叉轴示意图 -->
+<!-- img: axis.png — main and cross axis of Row and Column -->
 
-## 2 横排与竖排
+## 2 Rows and columns
 
-资料卡的上半部分是一个 `Row`：左边圆形头像，右边一个 `Column` 竖着放名字和简介，`crossAxisAlignment: CrossAxisAlignment.start` 让文字左对齐。下半部分又是一个 `Row`，放三个数字，用 `spaceAround` 均匀分开：
+The top of the header is a `Row`: a round avatar on the left, and a `Column` with the name and bio on the right; `crossAxisAlignment: CrossAxisAlignment.start` aligns the text to the left. The bottom is another `Row` with three numbers, spread out with `spaceAround`:
 
 ```dart
           Row(
@@ -40,7 +40,7 @@ English: [README.en.md](README.en.md)
           ),
 ```
 
-每个数字是一个小 Widget `Stat`：数字在上、名称在下。
+Each number is a small widget, `Stat`: the value on top, the label below.
 
 ```dart
 class Stat extends StatelessWidget {
@@ -50,11 +50,11 @@ class Stat extends StatelessWidget {
   final String value;
 ```
 
-在手机上逐个换对齐方式（`start`、`center`、`spaceBetween`……），看效果最直观。
+Switching the alignment values on the phone (`start`, `center`, `spaceBetween`...) is the quickest way to see what they do.
 
-## 3 间距与留白
+## 3 Spacing
 
-外面用一个 `Container` 包起来：`margin` 是外边距，`padding` 是内边距，`color` 是背景色。头像和名字之间用 `SizedBox(width: 16)` 留空隙。
+A `Container` wraps it all: `margin` is the space outside, `padding` the space inside, `color` the background. `SizedBox(width: 16)` adds a gap between the avatar and the name.
 
 ```dart
     return Container(
@@ -66,30 +66,30 @@ class Stat extends StatelessWidget {
         crossAxisAlignment: CrossAxisAlignment.start,
 ```
 
-注意 `mainAxisSize: MainAxisSize.min`：Column 默认会占满整个高度，背景色就会铺满全屏；设成 `min`，它只占内容需要的高度，看起来才像一张卡片。
+Note `mainAxisSize: MainAxisSize.min`: by default a Column takes the full height, so the background fills the whole screen. With `min`, it's only as tall as its content, and it looks like a card.
 
-<!-- img: profile-header.png — 手机上的资料卡 -->
+<!-- img: profile-header.png — the profile header on the phone -->
 
-## 小结
+## Summary
 
-- Row 横排、Column 竖排，排列方向是主轴
-- `mainAxisAlignment` 管主轴，`crossAxisAlignment` 管交叉轴
-- margin 在外、padding 在内，SizedBox 留空隙
-- Column 默认占满高度，用 `MainAxisSize.min` 收起来
+- Row lays out horizontally, Column vertically; that direction is the main axis
+- `mainAxisAlignment` controls the main axis, `crossAxisAlignment` the cross axis
+- margin is outside, padding inside; SizedBox adds a gap
+- A Column fills the full height by default; `MainAxisSize.min` shrinks it
 
-## 本课术语
+## Key terms
 
-| 中文 | English |
+| English | 中文 |
 |---|---|
-| 主轴 | main axis |
-| 交叉轴 | cross axis |
-| 外边距 | margin |
-| 内边距 | padding |
+| main axis | 主轴 |
+| cross axis | 交叉轴 |
+| margin | 外边距 |
+| padding | 内边距 |
 
-## 让 AI 来做
+## Ask AI
 
-> 用 Row 和 Column 做一个资料卡：左边圆形头像，右边名字和简介，下面一行三个数字均匀分布，外面加 16 的内边距。
+> Build a profile header with Row and Column: a round avatar on the left, name and bio on the right, a row of three evenly spaced numbers below, and 16 of padding around it.
 
-## 课后练习
+## Exercises
 
-1. 把三个数字改成 `spaceEvenly`，和 `spaceAround` 比一比有什么不同。
+1. Change the three numbers to `spaceEvenly` and compare it with `spaceAround`.

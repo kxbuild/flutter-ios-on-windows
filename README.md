@@ -1,64 +1,64 @@
-# Flutter 从入门到精通：在 Windows 上用 Flutter 开发 iOS App
+# Flutter: Beginner to Expert — build iOS apps with Flutter on Windows
 
-**在 Windows 电脑上，用 Flutter 从零开发 iOS App，装到 iPhone 真机上运行，最后上架 App Store。** 这是一套免费的中英双语视频课程，这个仓库是它的全部代码和图文教程。
+**Build iOS apps with Flutter on a Windows PC: from zero to an app running on your iPhone and submitted to the App Store.** A free video course in English and Chinese; this repo holds all of its code and written lessons.
 
-- **适合谁**：零基础初学者。不需要学过 Dart，有任何编程基础更好。
-- **做出什么**：跟着 38 课一步步做出习惯打卡 App「HabitDaily」（添加习惯、每日打卡、连续天数、打卡日历、本地保存、每日一句、提醒通知、中英双语），打包签名并提交 App Store；最后一课用 AI 编程助手一小时做出一个完整的记账 App。
-- **怎么学**：每天一课，每课 6–12 分钟、只讲一件事。每课都有起点代码和完成代码，跟着视频写，写完对照。
-- **版本**：Flutter 3.47.8 · Dart 3.13.7 · iOS 17 以上 · VS Code + KXBuild 扩展
+- **Who it's for**: complete beginners. No Dart needed; any programming experience helps.
+- **What you build**: over –8 lessons, HabitDaily, a habit tracker (habits, daily check-ins, streaks, a calendar, local storage, a quote of the day, reminders, English and Chinese), signed and submitted to the App Store. In the last lesson, an AI coding agent builds a complete expense-tracker app in one hour.
+- **How it works**: one lesson a day, ––12 minutes each, one topic per lesson. Every lesson has starting code and finished code: code along with the video, then compare.
+- **Versions**: Flutter –.47.8 · Dart –.1–.7 · iOS 17 or later · VS Code + the KXBuild extension
 
-English: [README.en.md](README.en.md)
+中文：[README.zh.md](README.zh.md)
 
 <!-- links -->
-**视频**：[YouTube 播放列表](https://www.youtube.com/playlist?list=PLPjfLxuxybDs)
+**Videos**: [YouTube playlist](https://www.youtube.com/playlist?list=PLPjfLxuxybDs)
 <!-- /links -->
 
-## 常见问题
+## FAQ
 
-**在 Windows 上能开发 iOS App 吗？**
-能。这套课全程在 Windows 上录制：用 VS Code 写 Flutter 代码，用 KXBuild 扩展编译、签名，通过数据线装到 iPhone 上运行和调试，热重载即时生效，最后打出能上传 App Store 的 .ipa。同样的流程在 Linux 和 macOS 上也能用。
+**Can I build iOS apps on Windows?**
+Yes. The whole course is recorded on Windows: write Flutter code in VS Code, build and sign with the KXBuild extension, install on an iPhone over USB, run and debug it with hot reload, and produce an .ipa ready for the App Store. The same workflow also works on Linux and macOS.
 
-**需要什么？**
-一台电脑（Windows、Linux 或 macOS）、一部 iOS 17 以上的 iPhone 和数据线、一个 Apple ID。免费的 Apple ID 就能在真机上调试；上架 App Store 需要付费的 Apple 开发者账号。
+**What do I need?**
+A computer (Windows, Linux or macOS), an iPhone with iOS 17 or later and a cable, and an Apple ID. A free Apple ID is enough to run on your own iPhone; publishing to the App Store needs a paid Apple Developer account.
 
-**我完全没学过编程，能跟上吗？**
-能。第 00 课先讲 AI 时代为什么还要学编程，第 01 课就在 iPhone 上跑起第一个应用。Dart 语法用到时再讲，穿插 4 节 Dart 速成课。
+**I've never programmed. Can I follow along?**
+Yes. Lesson 00 covers why learning to code still matters with AI; lesson 01 gets your first app running on an iPhone. Dart is taught as it comes up, with four short Dart lessons along the way.
 
-**代码可以随便用吗？**
-可以。全部代码和文档都在公有领域（The Unlicense），复制、修改、商用都不需要署名。
+**Can I use the code?**
+Yes. All code and text are in the public domain (The Unlicense): copy, change and use them for anything, no attribution needed.
 
-**有问题去哪儿问？**
-在本仓库的 [Discussions](https://github.com/kxbuild/flutter-ios-on-windows/discussions) 里提问或晒成果（话题 `#Flutter打卡`）；代码有错请提 [Issue](https://github.com/kxbuild/flutter-ios-on-windows/issues)。
+**Where do I ask questions?**
+In this repo's [Discussions](https://github.com/kxbuild/flutter-ios-on-windows/discussions) (share your progress with `#FlutterDaily` too). Found a bug in the code? Open an [Issue](https://github.com/kxbuild/flutter-ios-on-windows/issues).
 
-## 怎么用
+## How to use
 
-每一课一个目录（`lessons/`）：
+One folder per lesson (`lessons/`):
 
-- `README.md`：这一课的图文教程和视频链接
-- `start/`：这一课开始时的代码，跟着视频一起写
-- `final/`：这一课结束时的完整代码，写完对照
+- `README.md`: the written lesson and links to the video
+- `start/`: the code at the start of the lesson; follow along with the video
+- `final/`: the finished code; compare when you're done
 
-打开某一课的 `start/` 或 `final/`：在 VS Code 里打开这个文件夹，连上 iPhone，在 KXBuild 侧边栏点 Build & Run。第一次打开先运行一次 Doctor 体检。
+To open a lesson's `start/` or `final/`: open the folder in VS Code, connect your iPhone, and click Build & Run in the KXBuild view. The first time, run Doctor once.
 
 
-## 课程目录
+## Lessons
 
 <!-- lessons -->
-### 入门
+### Basics
 
-| # | 课程 | 视频 | 代码 |
+| # | Lesson | Video | Code |
 |---|---|---|---|
-| 00 | [AI 都会写代码了，还要学编程吗？](lessons/00-why-code/README.md) | [Bilibili](https://www.bilibili.com/video/BV1AqyJzRESi) · [YouTube](https://youtu.be/ktOP4-7I0_k) | [start](lessons/00-why-code/start) · [final](lessons/00-why-code/final) |
-| 01 | [跑起第一个应用](lessons/01-first-app/README.md) | [Bilibili](https://www.bilibili.com/video/BV1T8yJz8EA4) · [YouTube](https://youtu.be/X6LbHDJSKak) | [start](lessons/01-first-app/start) · [final](lessons/01-first-app/final) |
-| 02 | [项目结构与入口](lessons/02-project-structure/README.md) | [Bilibili](https://www.bilibili.com/video/BV1z3ydzEEn8) · [YouTube](https://youtu.be/UROCJV82VOI) | [start](lessons/02-project-structure/start) · [final](lessons/02-project-structure/final) |
-| 03 | [Dart：变量与函数](lessons/03-dart-basics/README.md) | [Bilibili](https://www.bilibili.com/video/BV1pgyqzTEqz) · [YouTube](https://youtu.be/YQgRRX8JGNA) | [start](lessons/03-dart-basics/start) · [final](lessons/03-dart-basics/final) |
-| 04 | [Widget 是什么](lessons/04-widgets/README.md) | [Bilibili](https://www.bilibili.com/video/BV1WxyizTEa4) · [YouTube](https://youtu.be/V2oxzQlI_Fs) | [start](lessons/04-widgets/start) · [final](lessons/04-widgets/final) |
-| 05 | [文字、图标与图片](lessons/05-text-images/README.md) | [Bilibili](https://www.bilibili.com/video/BV1FUyyzsEy8) · [YouTube](https://youtu.be/9xMlikfpmbw) | [start](lessons/05-text-images/start) · [final](lessons/05-text-images/final) |
-| 06 | [布局：行与列](lessons/06-row-column/README.md) | [Bilibili](https://www.bilibili.com/video/BV1t11szmE48) · [YouTube](https://youtu.be/QoDsIMYTbt4) | [start](lessons/06-row-column/start) · [final](lessons/06-row-column/final) |
-| 07 | [布局：Stack 与约束](lessons/07-stack-constraints/README.md) | [Bilibili](https://www.bilibili.com/video/BV1J11AzuEnT) · [YouTube](https://youtu.be/E4he8rLHEZE) | [start](lessons/07-stack-constraints/start) · [final](lessons/07-stack-constraints/final) |
-| 08 | [Dart：类与空安全](lessons/08-dart-classes/README.md) | [Bilibili](https://www.bilibili.com/video/BV1md1QzREAo) · [YouTube](https://youtu.be/J-RLM1UZqJI) | [start](lessons/08-dart-classes/start) · [final](lessons/08-dart-classes/final) |
+| 00 | [AI can write code now. Should you still learn to code?](lessons/00-why-code/README.md) | [Bilibili](https://www.bilibili.com/video/BV1AqyJzRESi) · [YouTube](https://youtu.be/ktOP4-7I0_k) | [start](lessons/00-why-code/start) · [final](lessons/00-why-code/final) |
+| 01 | [Your first Flutter app on iPhone](lessons/01-first-app/README.md) | [Bilibili](https://www.bilibili.com/video/BV1T8yJz8EA4) · [YouTube](https://youtu.be/X6LbHDJSKak) | [start](lessons/01-first-app/start) · [final](lessons/01-first-app/final) |
+| 02 | [Project structure and main.dart](lessons/02-project-structure/README.md) | [Bilibili](https://www.bilibili.com/video/BV1z3ydzEEn8) · [YouTube](https://youtu.be/UROCJV82VOI) | [start](lessons/02-project-structure/start) · [final](lessons/02-project-structure/final) |
+| 03 | [Dart basics: variables and functions](lessons/03-dart-basics/README.md) | [Bilibili](https://www.bilibili.com/video/BV1pgyqzTEqz) · [YouTube](https://youtu.be/YQgRRX8JGNA) | [start](lessons/03-dart-basics/start) · [final](lessons/03-dart-basics/final) |
+| 04 | [What is a widget](lessons/04-widgets/README.md) | [Bilibili](https://www.bilibili.com/video/BV1WxyizTEa4) · [YouTube](https://youtu.be/V2oxzQlI_Fs) | [start](lessons/04-widgets/start) · [final](lessons/04-widgets/final) |
+| 05 | [Text, icons and images](lessons/05-text-images/README.md) | [Bilibili](https://www.bilibili.com/video/BV1FUyyzsEy8) · [YouTube](https://youtu.be/9xMlikfpmbw) | [start](lessons/05-text-images/start) · [final](lessons/05-text-images/final) |
+| 06 | [Layout: Row and Column](lessons/06-row-column/README.md) | [Bilibili](https://www.bilibili.com/video/BV1t11szmE48) · [YouTube](https://youtu.be/QoDsIMYTbt4) | [start](lessons/06-row-column/start) · [final](lessons/06-row-column/final) |
+| 07 | [Layout: Stack and constraints](lessons/07-stack-constraints/README.md) | [Bilibili](https://www.bilibili.com/video/BV1J11AzuEnT) · [YouTube](https://youtu.be/E4he8rLHEZE) | [start](lessons/07-stack-constraints/start) · [final](lessons/07-stack-constraints/final) |
+| 08 | [Dart basics: classes and null safety](lessons/08-dart-classes/README.md) | [Bilibili](https://www.bilibili.com/video/BV1md1QzREAo) · [YouTube](https://youtu.be/J-RLM1UZqJI) | [start](lessons/08-dart-classes/start) · [final](lessons/08-dart-classes/final) |
 <!-- /lessons -->
 
-## 许可
+## License
 
-本仓库的代码和文档都放弃版权、进入公有领域（[The Unlicense](LICENSE)）：可以随意复制、修改、商用，不需要署名。
+Everything in this repo, code and text, is in the public domain ([The Unlicense](LICENSE)): copy, change and use it for anything, no attribution needed.

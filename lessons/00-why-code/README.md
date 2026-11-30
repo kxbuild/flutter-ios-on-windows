@@ -1,82 +1,82 @@
-# 00 AI 都会写代码了，还要学编程吗？
+# 00 AI can write code now. Should you still learn to code?
 
-English: [README.en.md](README.en.md)
+中文：[README.zh.md](README.zh.md)
 
 <!-- video -->
-**视频**：[Bilibili](https://www.bilibili.com/video/BV1AqyJzRESi) · [YouTube](https://youtu.be/ktOP4-7I0_k)
+**Video**: [Bilibili](https://www.bilibili.com/video/BV1AqyJzRESi) · [YouTube](https://youtu.be/ktOP4-7I0_k)
 <!-- /video -->
 
-**代码**：这是开课导读，没有代码。
+**Code**: this is the course intro; there is no code.
 
-## 本课目标
+## Goals
 
-- 说清 AI 编程助手擅长什么、不擅长什么
-- 明白 AI 时代学编程该学什么：术语、概念、边界、验收
-- 知道这套课怎么学：在 Windows 上用 Flutter 开发 iOS App，最后用 AI 一小时做一个 App
+- Know what AI coding agents are good at, and where they fall short
+- See what to learn about programming now: terms, concepts, limits, and checking
+- Know how this course works: build iOS apps with Flutter on Windows, and finish by building an app with AI in one hour
 
-## 1 AI 能做什么
+## 1 What AI can do
 
-先说实话：AI 编程助手已经非常能干。你说一句“做一个登录页”，几秒就能得到能跑的代码。它还能解释代码、帮你查资料、写测试，很多简单的事一句话就能做完。
+Let's be honest: AI coding agents are very capable now. Ask for a login screen, and you get working code in seconds. They also explain code, look things up, and write tests. Many simple tasks take just one sentence.
 
-所以这套课不会让你和 AI 比打字速度。
+So this course won't ask you to out-type an AI.
 
-## 2 它做不到什么
+## 2 Where it falls short
 
-AI 会出错，而且错的时候也很自信：
+AI makes mistakes, and it sounds sure even when it's wrong:
 
-- 它会编出根本不存在的接口；
-- 会把你的需求理解偏；
-- 会说“已经完成了”，其实没做完。
+- it can invent functions that don't exist;
+- it can misread what you asked for;
+- it can say "done" when it isn't.
 
-视频里有个例子：让 AI 做一行横着排的按钮，手机上出现了黄黑条——内容放不下，溢出（overflow）了。让它修，它把字改小了；换个更长的标题，又坏了。
+In the video, AI is asked for a row of buttons. The iPhone shows a yellow and black bar: the content doesn't fit and overflows. Asked to fix it, the AI shrinks the text, and a longer title breaks it again.
 
-<!-- img: ai-mistake.png — iPhone 上的溢出黄黑条 -->
+<!-- img: ai-mistake.png — the yellow and black overflow bar on the iPhone -->
 
-看不懂代码，你就只能一遍遍让它重试。
+If you can't read the code, all you can do is ask it to try again.
 
-## 3 你要学什么
+## 3 What you need to learn
 
-首先，**不用死记语法**。语法细节，AI 记得比谁都全。真正要学的是四样：
+First, **you don't need to memorize syntax**. AI remembers every detail of it better than anyone. What you need is four things:
 
-1. **术语**：你和 AI 的共同语言。只会说“那个列表不对劲”，AI 只能猜；说得出“把首页的列表改成 ListView.builder”，它一次就能改对。术语也是你查资料、看文档的钥匙。
-2. **概念**：比如状态、异步、布局约束。懂了概念，才能判断 AI 的方案好不好，而不只是看它能不能跑。
-3. **边界**：程序能做什么、不能做什么、擅长什么，什么容易、什么昂贵。知道边界，你提的需求才靠谱，也不会被 AI 一句“做好了”糊弄过去。
-4. **验收**：读懂代码、会调试、会测试。写不出来没关系，读不懂就没法审。AI 写错的时候，你得能发现，还能找到错在哪。
+1. **Terms**: the language you share with AI. Say "that list looks wrong," and AI has to guess. Say "make the home list a ListView.builder," and it gets it right the first time. Terms are also the keys to search and documentation.
+2. **Concepts**: state, async code, layout constraints. With them, you can judge whether AI's approach is good, not just whether it runs.
+3. **Limits**: what programs can and can't do, what they're good at, what's easy and what's expensive. Knowing the limits makes your requests realistic, and AI can't fool you with "all done."
+4. **Checking**: reading code, debugging, and testing. Not being able to write it is fine; not being able to read it means you can't review it. When AI gets it wrong, you need to spot it and find where.
 
-一句话：**会编程的人用 AI 是加速，不会编程的人用 AI 是碰运气。** 这套课就是让你成为前一种人。
+In short: **if you can code, AI makes you faster. If you can't, AI is a gamble.** This course makes you the first kind.
 
-## 4 这套课怎么学
+## 4 How this course works
 
-这套课教你**在 Windows 上用 Flutter 开发 iOS App**：
+This course teaches you to **build iOS apps with Flutter on Windows**:
 
-- 第 01–38 课：从零开始，一步步做出习惯打卡 App「HabitDaily」，最后提交到 App Store；
-- 第 39 课：用 AI 编程助手一小时做一个完整的 App，那时你会发现学过的每一课都用得上。
+- Lessons 01–38: starting from zero, we build HabitDaily, a habit tracker, step by step, and submit it to the App Store;
+- Lesson 39: an AI coding agent builds a full app in one hour, and you'll see every lesson pay off.
 
-<!-- img: habitdaily.png — HabitDaily 的首页、打卡和日历三屏 -->
+<!-- img: habitdaily.png — HabitDaily's home, check-in and calendar screens -->
 
-怎么学：
+How it works:
 
-- 每天一课，每课十分钟左右，只讲一件事；
-- 每课都有起点代码和完成代码，就在这个仓库的 `lessons/` 里；
-- 每课小结会列出“本课术语”，还会告诉你这一步交给 AI 可以怎么说；
-- 不需要任何编程基础，Dart 语法用到时再讲。
+- one lesson a day, about ten minutes each, one topic at a time;
+- every lesson has starting and finished code in this repo's `lessons/`;
+- every recap lists the key terms and shows how you'd ask AI to do that step;
+- no coding experience needed; we'll learn Dart along the way.
 
-## 小结
+## Summary
 
-- AI 编程助手很能干，但会出错，还会很自信地出错
-- AI 时代学编程，重点是术语、概念、边界和验收，不是死记语法
-- 会编程的人用 AI 是加速，不会的人是碰运气
+- AI coding agents are capable, but they make mistakes, confidently
+- Learning to code now means terms, concepts, limits, and checking, not memorizing syntax
+- If you can code, AI makes you faster; if you can't, it's a gamble
 
-## 本课术语
+## Key terms
 
-| 中文 | English |
+| English | 中文 |
 |---|---|
-| AI 编程助手 | AI coding agent |
-| 术语 | term |
-| 溢出 | overflow |
-| 验收 | acceptance check |
+| AI coding agent | AI 编程助手 |
+| term | 术语 |
+| overflow | 溢出 |
+| acceptance check | 验收 |
 
-## 课后练习
+## Exercises
 
-1. 写下一个你最想做的 App，第 39 课用得上。
-2. 有问题可以在本仓库的 [Discussions](https://github.com/kxbuild/flutter-ios-on-windows/discussions) 里提。
+1. Write down an app you'd love to build. You'll use it in lesson 39.
+2. Questions are welcome in this repo's [Discussions](https://github.com/kxbuild/flutter-ios-on-windows/discussions).

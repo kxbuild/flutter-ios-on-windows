@@ -1,32 +1,32 @@
-# 03 Dart：变量与函数
+# 03 Dart basics: variables and functions
 
-English: [README.en.md](README.en.md)
+中文：[README.zh.md](README.zh.md)
 
 <!-- video -->
-**视频**：[Bilibili](https://www.bilibili.com/video/BV1pgyqzTEqz) · [YouTube](https://youtu.be/YQgRRX8JGNA)
+**Video**: [Bilibili](https://www.bilibili.com/video/BV1pgyqzTEqz) · [YouTube](https://youtu.be/YQgRRX8JGNA)
 <!-- /video -->
 
-**代码**：起点 [start](start) ｜ 完成 [final](final)
+**Code**: [start](start) | [final](final)
 
-> 这一课只新增 `bin/dart_basics.dart`，App 代码不变。不用背，看懂、会用就行。
+> This lesson only adds `bin/dart_basics.dart`; the app code doesn't change. No memorizing: just read and use it.
 
-## 本课目标
+## Goals
 
-- 分清 var、final、const：哪个能改，哪个不能改
-- 认识几种常用类型，会用字符串插值（string interpolation）
-- 读懂函数的写法，尤其是命名参数（named parameter）和 required
+- Tell var, final, and const apart: which can change and which can't
+- Know a few common types and use string interpolation
+- Read function signatures, especially named parameters and required
 
-## 1 变量与类型
+## 1 Variables and types
 
-变量（variable）就是给一个值起个名字。Dart 里常见三种写法：
+A variable gives a value a name. Dart has three common ways to declare one:
 
-- `var`：之后还能改；
-- `final`：只能赋值一次；
-- `const`：写代码的时候值就已经定死了。
+- `var`: can change later;
+- `final`: set once;
+- `const`: fixed when you write the code.
 
-拿不准的时候，先用 `final`。类型（type）可以写在变量名前面，比如 `String`、`double`、`bool`；不写，Dart 会自己推断。
+When in doubt, start with `final`. You can write the type before the name, like `String`, `double`, `bool`; leave it out and Dart infers it.
 
-新建 `bin/dart_basics.dart`。第一行的注释告诉检查工具：这个文件可以用 `print`。
+Create `bin/dart_basics.dart`. The first-line comment tells the linter that `print` is fine in this file.
 
 ```dart
 // ignore_for_file: avoid_print
@@ -42,15 +42,15 @@ void main() {
   print(count);
 ```
 
-这里不跑 App，在终端里直接运行 Dart 代码：
+No app here: run Dart code directly in the terminal:
 
 ```powershell
 dart run bin/dart_basics.dart
 ```
 
-## 2 字符串插值
+## 2 String interpolation
 
-想把值放进字符串，用 `$` 加变量名；如果是一段计算，用 `${...}` 包起来。Flutter 里显示数字全靠它。
+To put a value in a string, use `$` and the name; for a calculation, wrap it in `${...}`. Flutter uses this to show numbers.
 
 ```dart
   // String interpolation
@@ -59,12 +59,12 @@ dart run bin/dart_basics.dart
   print('Double: ${count * 2}');
 ```
 
-## 3 函数与命名参数
+## 3 Functions and named parameters
 
-函数（function）有两种参数：
+Functions have two kinds of parameters:
 
-- **位置参数**：按顺序传；
-- **命名参数**：写在花括号里，调用时要写上名字。加了 `required` 就必须传；有默认值的可以不传。
+- **positional**: passed in order;
+- **named**: in braces, and you write their names when calling. `required` means you must pass it; one with a default can be left out.
 
 ```dart
 int add(int a, int b) {
@@ -80,7 +80,7 @@ void greet({required String name, int times = 1}) {
 }
 ```
 
-`add` 是完整写法；只有一句的函数可以用箭头简写，比如 `square`。调用时：
+`add` is the full form; a one-line function can use the arrow shorthand, like `square`. Calling them:
 
 ```dart
   // Functions
@@ -90,45 +90,45 @@ void greet({required String name, int times = 1}) {
   greet(name: 'Bob', times: 2);
 ```
 
-`name: 'Ann'` 一看就知道这个值是什么意思，所以 Flutter 到处都在用命名参数。
+`name: 'Ann'` makes the meaning obvious, which is why Flutter uses named parameters everywhere.
 
-<!-- img: terminal.png — 终端里运行 dart_basics.dart 的输出 -->
+<!-- img: terminal.png — the output of dart_basics.dart in the terminal -->
 
-## 4 回到 Flutter 代码
+## 4 Back to Flutter code
 
-回到 `lib/main.dart`，刚学的东西就在这里。`MyHomePage` 的构造函数用的就是命名参数，其中 `title` 是 required：
+Back in `lib/main.dart`, here's what we just learned. `MyHomePage`'s constructor uses a named parameter, and `title` is required:
 
 ```dart
   const MyHomePage({super.key, required this.title});
 ```
 
-所以创建首页的时候，要写 `title:` 再跟上标题：
+So creating the home page means writing `title:` and the text:
 
 ```dart
       home: const MyHomePage(title: 'Hello, Flutter!'),
 ```
 
-## 小结
+## Summary
 
-- var 能改，final 只赋值一次，const 写死
-- 字符串里用 `$name` 和 `${表达式}` 放进值
-- 命名参数写在花括号里，required 就必须传
+- var can change, final is set once, const is fixed
+- Use `$name` and `${expression}` to put values in strings
+- Named parameters go in braces; required ones must be passed
 
-## 本课术语
+## Key terms
 
-| 中文 | English |
+| English | 中文 |
 |---|---|
-| 变量 | variable |
-| 类型 | type |
-| 字符串插值 | string interpolation |
-| 函数 | function |
-| 命名参数 | named parameter |
-| 箭头函数 | arrow function |
+| variable | 变量 |
+| type | 类型 |
+| string interpolation | 字符串插值 |
+| function | 函数 |
+| named parameter | 命名参数 |
+| arrow function | 箭头函数 |
 
-## 让 AI 来做
+## Ask AI
 
-> 写一个 Dart 函数 greet，用命名参数：name 必填，times 默认 1，按次数打印问候。
+> Write a Dart function greet with named parameters: name is required, times defaults to 1, and it prints a greeting that many times.
 
-## 课后练习
+## Exercises
 
-1. 给 `greet` 再加一个命名参数 `punctuation`，默认值是 `'!'`。
+1. Add another named parameter `punctuation` to `greet`, defaulting to `'!'`.

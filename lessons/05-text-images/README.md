@@ -1,23 +1,23 @@
-# 05 文字、图标与图片
+# 05 Text, icons and images
 
-English: [README.en.md](README.en.md)
+中文：[README.zh.md](README.zh.md)
 
 <!-- video -->
-**视频**：[Bilibili](https://www.bilibili.com/video/BV1FUyyzsEy8) · [YouTube](https://youtu.be/9xMlikfpmbw)
+**Video**: [Bilibili](https://www.bilibili.com/video/BV1FUyyzsEy8) · [YouTube](https://youtu.be/9xMlikfpmbw)
 <!-- /video -->
 
-**代码**：起点 [start](start) ｜ 完成 [final](final)
+**Code**: [start](start) | [final](final)
 
-## 本课目标
+## Goals
 
-- 用 TextStyle 改文字的大小、粗细、颜色、斜体
-- 用 Icon 显示 Material 图标
-- 在 pubspec.yaml 登记资源（asset），用 `Image.asset` 显示本地图片
-- 用 `Image.network` 显示网络图片，并处理加载失败
+- Use TextStyle for text size, weight, color, and italics
+- Show Material icons with Icon
+- Register an asset in pubspec.yaml and show a local image with `Image.asset`
+- Show an image from the web with `Image.network`, and handle failures
 
-## 1 文字样式
+## 1 Text styles
 
-接着上一课的 `GreetingCard`。文字的大小、粗细、颜色都写在 **TextStyle**（文字样式）里，通过 `Text` 的 `style` 传进去：
+We continue with last lesson's `GreetingCard`. Size, weight, and color go into a **TextStyle**, passed to `Text` as `style`:
 
 ```dart
         const Text(
@@ -34,38 +34,38 @@ English: [README.en.md](README.en.md)
         ),
 ```
 
-## 2 图标
+## 2 Icons
 
-Flutter 自带一整套 Material 图标，用 **Icon** 显示，`Icons.` 后面打几个字母就能从补全里挑：
+Flutter comes with a full set of Material icons. Show one with **Icon**; type a few letters after `Icons.` and pick from completion:
 
 ```dart
         const Icon(Icons.wb_sunny, size: 48, color: Colors.orange),
 ```
 
-## 3 本地图片
+## 3 Local images
 
-打包进 App 的图片叫资源（asset）。分两步：
+Images bundled with the app are called assets. Two steps:
 
-1. 把图片放进 `assets/images/`，在 `pubspec.yaml` 里登记这个文件夹（注意缩进）：
+1. Put the image in `assets/images/` and register the folder in `pubspec.yaml` (mind the indentation):
 
 ```yaml
   assets:
     - assets/images/
 ```
 
-2. 在代码里用 `Image.asset` 显示：
+2. Show it with `Image.asset`:
 
 ```dart
         Image.asset('assets/images/sunrise.png', width: 240),
 ```
 
-新加的资源热重载认不到，要做一次**热重启**。另外，`Column` 前面原来的 `const` 要挪到各个子 Widget 上，因为图片不是 const 的。
+Hot reload doesn't pick up new assets; do a **hot restart**. Also, the `const` in front of `Column` moves onto the child widgets, because the image isn't const.
 
-<!-- img: assets.png — 手机上显示出本地图片 -->
+<!-- img: assets.png — the local image on the phone -->
 
-## 4 网络图片
+## 4 Network images
 
-`Image.network` 从网址加载图片。网络可能不通，所以用 `errorBuilder` 准备一个加载失败时显示的图标：
+`Image.network` loads an image from a URL. The network can fail, so `errorBuilder` provides an icon to show instead:
 
 ```dart
         Image.network(
@@ -78,30 +78,30 @@ Flutter 自带一整套 Material 图标，用 **Icon** 显示，`Icons.` 后面�
         ),
 ```
 
-`bannerUrl` 是写在文件开头的一个常量，指向一张教程用的练习图片。
+`bannerUrl` is a constant at the top of the file, pointing to a practice image for tutorials.
 
-<!-- img: network.png — 文字、图标、本地图片和网络图片一起显示 -->
+<!-- img: network.png — text, icon, local image and network image together -->
 
-## 小结
+## Summary
 
-- 文字样式写在 TextStyle 里
-- 本地图片先在 pubspec.yaml 登记，新资源要热重启
-- 网络图片用 `Image.network`，记得处理加载失败
+- Text styles go in TextStyle
+- Register local images in pubspec.yaml; new assets need a hot restart
+- Use `Image.network` for web images, and handle load failures
 
-## 本课术语
+## Key terms
 
-| 中文 | English |
+| English | 中文 |
 |---|---|
-| 文字样式 | TextStyle |
-| 图标 | Icon |
-| 资源 | asset |
-| 网络图片 | Image.network |
-| 热重启 | hot restart |
+| TextStyle | 文字样式 |
+| Icon | 图标 |
+| asset | 资源 |
+| Image.network | 网络图片 |
+| hot restart | 热重启 |
 
-## 让 AI 来做
+## Ask AI
 
-> 在 GreetingCard 的 Column 里加一张本地图片 assets/images/sunrise.png，宽 240，并在 pubspec.yaml 里登记 assets/images/ 文件夹。
+> In GreetingCard's Column, add the local image assets/images/sunrise.png, 240 wide, and register the assets/images/ folder in pubspec.yaml.
 
-## 课后练习
+## Exercises
 
-1. 用 `Text.rich` 让一句话里有两种颜色。
+1. Use `Text.rich` to show one sentence in two colors.
