@@ -58,6 +58,7 @@ English: [README.md](README.md)
 | 07 | [布局：Stack 与约束](lessons/07-stack-constraints/README.zh.md) | [Bilibili](https://www.bilibili.com/video/BV1J11AzuEnT) · [YouTube](https://youtu.be/E4he8rLHEZE) | [start](lessons/07-stack-constraints/start) · [final](lessons/07-stack-constraints/final) |
 | 08 | [Dart：类与空安全](lessons/08-dart-classes/README.zh.md) | [Bilibili](https://www.bilibili.com/video/BV1md1QzREAo) · [YouTube](https://youtu.be/J-RLM1UZqJI) | [start](lessons/08-dart-classes/start) · [final](lessons/08-dart-classes/final) |
 | 09 | [setState 与状态](lessons/09-set-state/README.zh.md) | [Bilibili](https://www.bilibili.com/video/BV1RA1hz6EKz) · [YouTube](https://youtu.be/7ZAx-g6iVdk) | [start](lessons/09-set-state/start) · [final](lessons/09-set-state/final) |
+| 10 | [小练习：个人名片](lessons/10-profile-card/README.zh.md) | [Bilibili](https://www.bilibili.com/video/BV1GH1zzhERR) · [YouTube](https://youtu.be/TLeNECpw0YA) | [start](lessons/10-profile-card/start) · [final](lessons/10-profile-card/final) |
 <!-- /lessons -->
 
 ## 许可

@@ -58,6 +58,7 @@ To open a lesson's `start/` or `final/`: open the folder in VS Code, connect you
 | 07 | [Layout: Stack and constraints](lessons/07-stack-constraints/README.md) | [Bilibili](https://www.bilibili.com/video/BV1J11AzuEnT) · [YouTube](https://youtu.be/E4he8rLHEZE) | [start](lessons/07-stack-constraints/start) · [final](lessons/07-stack-constraints/final) |
 | 08 | [Dart basics: classes and null safety](lessons/08-dart-classes/README.md) | [Bilibili](https://www.bilibili.com/video/BV1md1QzREAo) · [YouTube](https://youtu.be/J-RLM1UZqJI) | [start](lessons/08-dart-classes/start) · [final](lessons/08-dart-classes/final) |
 | 09 | [StatefulWidget and setState](lessons/09-set-state/README.md) | [Bilibili](https://www.bilibili.com/video/BV1RA1hz6EKz) · [YouTube](https://youtu.be/7ZAx-g6iVdk) | [start](lessons/09-set-state/start) · [final](lessons/09-set-state/final) |
+| 10 | [Mini project: a profile card](lessons/10-profile-card/README.md) | [Bilibili](https://www.bilibili.com/video/BV1GH1zzhERR) · [YouTube](https://youtu.be/TLeNECpw0YA) | [start](lessons/10-profile-card/start) · [final](lessons/10-profile-card/final) |
 <!-- /lessons -->
 
 ## License
