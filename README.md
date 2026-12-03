@@ -59,6 +59,12 @@ To open a lesson's `start/` or `final/`: open the folder in VS Code, connect you
 | 08 | [Dart basics: classes and null safety](lessons/08-dart-classes/README.md) | [Bilibili](https://www.bilibili.com/video/BV1md1QzREAo) · [YouTube](https://youtu.be/J-RLM1UZqJI) | [start](lessons/08-dart-classes/start) · [final](lessons/08-dart-classes/final) |
 | 09 | [StatefulWidget and setState](lessons/09-set-state/README.md) | [Bilibili](https://www.bilibili.com/video/BV1RA1hz6EKz) · [YouTube](https://youtu.be/7ZAx-g6iVdk) | [start](lessons/09-set-state/start) · [final](lessons/09-set-state/final) |
 | 10 | [Mini project: a profile card](lessons/10-profile-card/README.md) | [Bilibili](https://www.bilibili.com/video/BV1GH1zzhERR) · [YouTube](https://youtu.be/TLeNECpw0YA) | [start](lessons/10-profile-card/start) · [final](lessons/10-profile-card/final) |
+
+### Core
+
+| # | Lesson | Video | Code |
+|---|---|---|---|
+| 11 | [Buttons and gestures](lessons/11-gestures/README.md) | [Bilibili](https://www.bilibili.com/video/BV1rjkBzPESC) · [YouTube](https://youtu.be/fnqhD1p86dc) | [start](lessons/11-gestures/start) · [final](lessons/11-gestures/final) |
 <!-- /lessons -->
 
 ## License
