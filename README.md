@@ -65,6 +65,7 @@ To open a lesson's `start/` or `final/`: open the folder in VS Code, connect you
 | # | Lesson | Video | Code |
 |---|---|---|---|
 | 11 | [Buttons and gestures](lessons/11-gestures/README.md) | [Bilibili](https://www.bilibili.com/video/BV1rjkBzPESC) · [YouTube](https://youtu.be/fnqhD1p86dc) | [start](lessons/11-gestures/start) · [final](lessons/11-gestures/final) |
+| 12 | [Lists with ListView](lessons/12-listview/README.md) | [Bilibili](https://www.bilibili.com/video/BV1HMkpzsEY5) · [YouTube](https://youtu.be/VYf5jxurZVo) | [start](lessons/12-listview/start) · [final](lessons/12-listview/final) |
 <!-- /lessons -->
 
 ## License
