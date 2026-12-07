@@ -66,6 +66,7 @@ English: [README.md](README.md)
 |---|---|---|---|
 | 11 | [按钮与手势](lessons/11-gestures/README.zh.md) | [Bilibili](https://www.bilibili.com/video/BV1rjkBzPESC) · [YouTube](https://youtu.be/fnqhD1p86dc) | [start](lessons/11-gestures/start) · [final](lessons/11-gestures/final) |
 | 12 | [ListView 列表](lessons/12-listview/README.zh.md) | [Bilibili](https://www.bilibili.com/video/BV1HMkpzsEY5) · [YouTube](https://youtu.be/VYf5jxurZVo) | [start](lessons/12-listview/start) · [final](lessons/12-listview/final) |
+| 13 | [Dart：集合](lessons/13-dart-collections/README.zh.md) | [Bilibili](https://www.bilibili.com/video/BV1RGkDzsEDH) · [YouTube](https://youtu.be/Fpv3AKAAcp8) | [start](lessons/13-dart-collections/start) · [final](lessons/13-dart-collections/final) |
 <!-- /lessons -->
 
 ## 许可
