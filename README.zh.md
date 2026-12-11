@@ -70,6 +70,7 @@ English: [README.md](README.md)
 | 14 | [输入框与表单](lessons/14-forms/README.zh.md) | [Bilibili](https://www.bilibili.com/video/BV18dkZzuE9u) · [YouTube](https://youtu.be/KCi1XWMeCPQ) | [start](lessons/14-forms/start) · [final](lessons/14-forms/final) |
 | 15 | [页面跳转与传值](lessons/15-navigation/README.zh.md) | [Bilibili](https://www.bilibili.com/video/BV14DCvzMEiG) · [YouTube](https://youtu.be/qGTKORzfBeY) | [start](lessons/15-navigation/start) · [final](lessons/15-navigation/final) |
 | 16 | [主线开工：习惯首页](lessons/16-habit-home/README.zh.md) | [Bilibili](https://www.bilibili.com/video/BV1WyC7zEEQ2) · [YouTube](https://youtu.be/RE_Ke6wQI4A) | [start](lessons/16-habit-home/start) · [final](lessons/16-habit-home/final) |
+| 17 | [添加习惯页面](lessons/17-add-habit/README.zh.md) | [Bilibili](https://www.bilibili.com/video/BV1wPC4zqELc) · [YouTube](https://youtu.be/KwnfcGzVN-c) | [start](lessons/17-add-habit/start) · [final](lessons/17-add-habit/final) |
 <!-- /lessons -->
 
 ## 许可

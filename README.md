@@ -70,6 +70,7 @@ To open a lesson's `start/` or `final/`: open the folder in VS Code, connect you
 | 14 | [Text fields and forms](lessons/14-forms/README.md) | [Bilibili](https://www.bilibili.com/video/BV18dkZzuE9u) · [YouTube](https://youtu.be/KCi1XWMeCPQ) | [start](lessons/14-forms/start) · [final](lessons/14-forms/final) |
 | 15 | [Navigation and passing data](lessons/15-navigation/README.md) | [Bilibili](https://www.bilibili.com/video/BV14DCvzMEiG) · [YouTube](https://youtu.be/qGTKORzfBeY) | [start](lessons/15-navigation/start) · [final](lessons/15-navigation/final) |
 | 16 | [HabitDaily: the home screen](lessons/16-habit-home/README.md) | [Bilibili](https://www.bilibili.com/video/BV1WyC7zEEQ2) · [YouTube](https://youtu.be/RE_Ke6wQI4A) | [start](lessons/16-habit-home/start) · [final](lessons/16-habit-home/final) |
+| 17 | [Adding a habit](lessons/17-add-habit/README.md) | [Bilibili](https://www.bilibili.com/video/BV1wPC4zqELc) · [YouTube](https://youtu.be/KwnfcGzVN-c) | [start](lessons/17-add-habit/start) · [final](lessons/17-add-habit/final) |
 <!-- /lessons -->
 
 ## License
