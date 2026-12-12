@@ -71,6 +71,7 @@ To open a lesson's `start/` or `final/`: open the folder in VS Code, connect you
 | 15 | [Navigation and passing data](lessons/15-navigation/README.md) | [Bilibili](https://www.bilibili.com/video/BV14DCvzMEiG) · [YouTube](https://youtu.be/qGTKORzfBeY) | [start](lessons/15-navigation/start) · [final](lessons/15-navigation/final) |
 | 16 | [HabitDaily: the home screen](lessons/16-habit-home/README.md) | [Bilibili](https://www.bilibili.com/video/BV1WyC7zEEQ2) · [YouTube](https://youtu.be/RE_Ke6wQI4A) | [start](lessons/16-habit-home/start) · [final](lessons/16-habit-home/final) |
 | 17 | [Adding a habit](lessons/17-add-habit/README.md) | [Bilibili](https://www.bilibili.com/video/BV1wPC4zqELc) · [YouTube](https://youtu.be/KwnfcGzVN-c) | [start](lessons/17-add-habit/start) · [final](lessons/17-add-habit/final) |
+| 18 | [Check-ins and lifting state up](lessons/18-check-ins/README.md) | [Bilibili](https://www.bilibili.com/video/BV1p4ywzBEqb) · [YouTube](https://youtu.be/OpwaZYJ763U) | [start](lessons/18-check-ins/start) · [final](lessons/18-check-ins/final) |
 <!-- /lessons -->
 
 ## License
