@@ -72,6 +72,7 @@ English: [README.md](README.md)
 | 16 | [主线开工：习惯首页](lessons/16-habit-home/README.zh.md) | [Bilibili](https://www.bilibili.com/video/BV1WyC7zEEQ2) · [YouTube](https://youtu.be/RE_Ke6wQI4A) | [start](lessons/16-habit-home/start) · [final](lessons/16-habit-home/final) |
 | 17 | [添加习惯页面](lessons/17-add-habit/README.zh.md) | [Bilibili](https://www.bilibili.com/video/BV1wPC4zqELc) · [YouTube](https://youtu.be/KwnfcGzVN-c) | [start](lessons/17-add-habit/start) · [final](lessons/17-add-habit/final) |
 | 18 | [打卡与状态提升](lessons/18-check-ins/README.zh.md) | [Bilibili](https://www.bilibili.com/video/BV1p4ywzBEqb) · [YouTube](https://youtu.be/OpwaZYJ763U) | [start](lessons/18-check-ins/start) · [final](lessons/18-check-ins/final) |
+| 19 | [Provider 入门](lessons/19-provider/README.zh.md) | [Bilibili](https://www.bilibili.com/video/BV1UNC2zqEEL) · [YouTube](https://youtu.be/fLA3E6iPY2A) | [start](lessons/19-provider/start) · [final](lessons/19-provider/final) |
 <!-- /lessons -->
 
 ## 许可
