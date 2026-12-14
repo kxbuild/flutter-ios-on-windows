@@ -73,6 +73,7 @@ To open a lesson's `start/` or `final/`: open the folder in VS Code, connect you
 | 17 | [Adding a habit](lessons/17-add-habit/README.md) | [Bilibili](https://www.bilibili.com/video/BV1wPC4zqELc) · [YouTube](https://youtu.be/KwnfcGzVN-c) | [start](lessons/17-add-habit/start) · [final](lessons/17-add-habit/final) |
 | 18 | [Check-ins and lifting state up](lessons/18-check-ins/README.md) | [Bilibili](https://www.bilibili.com/video/BV1p4ywzBEqb) · [YouTube](https://youtu.be/OpwaZYJ763U) | [start](lessons/18-check-ins/start) · [final](lessons/18-check-ins/final) |
 | 19 | [State management with Provider](lessons/19-provider/README.md) | [Bilibili](https://www.bilibili.com/video/BV1UNC2zqEEL) · [YouTube](https://youtu.be/fLA3E6iPY2A) | [start](lessons/19-provider/start) · [final](lessons/19-provider/final) |
+| 20 | [Review and challenge: Core (review)](lessons/20-review-core/README.md) | [Bilibili](https://www.bilibili.com/video/BV1g7CRzaEzv) · [YouTube](https://youtu.be/lAF7vhcz63Q) | [start](lessons/20-review-core/start) · [final](lessons/20-review-core/final) |
 <!-- /lessons -->
 
 ## License
