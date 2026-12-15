@@ -74,6 +74,12 @@ English: [README.md](README.md)
 | 18 | [打卡与状态提升](lessons/18-check-ins/README.zh.md) | [Bilibili](https://www.bilibili.com/video/BV1p4ywzBEqb) · [YouTube](https://youtu.be/OpwaZYJ763U) | [start](lessons/18-check-ins/start) · [final](lessons/18-check-ins/final) |
 | 19 | [Provider 入门](lessons/19-provider/README.zh.md) | [Bilibili](https://www.bilibili.com/video/BV1UNC2zqEEL) · [YouTube](https://youtu.be/fLA3E6iPY2A) | [start](lessons/19-provider/start) · [final](lessons/19-provider/final) |
 | 20 | [复习与挑战：核心篇（复习）](lessons/20-review-core/README.zh.md) | [Bilibili](https://www.bilibili.com/video/BV1g7CRzaEzv) · [YouTube](https://youtu.be/lAF7vhcz63Q) | [start](lessons/20-review-core/start) · [final](lessons/20-review-core/final) |
+
+### 进阶
+
+| # | 课程 | 视频 | 代码 |
+|---|---|---|---|
+| 21 | [主题与配色](lessons/21-themes/README.zh.md) | [Bilibili](https://www.bilibili.com/video/BV1LoUAzrEXM) · [YouTube](https://youtu.be/sVwas_rBi38) | [start](lessons/21-themes/start) · [final](lessons/21-themes/final) |
 <!-- /lessons -->
 
 ## 许可
