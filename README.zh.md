@@ -80,6 +80,7 @@ English: [README.md](README.md)
 | # | 课程 | 视频 | 代码 |
 |---|---|---|---|
 | 21 | [主题与配色](lessons/21-themes/README.zh.md) | [Bilibili](https://www.bilibili.com/video/BV1LoUAzrEXM) · [YouTube](https://youtu.be/sVwas_rBi38) | [start](lessons/21-themes/start) · [final](lessons/21-themes/final) |
+| 22 | [使用 pub 包](lessons/22-pub-packages/README.zh.md) | [Bilibili](https://www.bilibili.com/video/BV1xTmUzUEv8) · [YouTube](https://youtu.be/cjmtZvYD8sc) | [start](lessons/22-pub-packages/start) · [final](lessons/22-pub-packages/final) |
 <!-- /lessons -->
 
 ## 许可

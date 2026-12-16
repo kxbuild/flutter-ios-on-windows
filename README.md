@@ -80,6 +80,7 @@ To open a lesson's `start/` or `final/`: open the folder in VS Code, connect you
 | # | Lesson | Video | Code |
 |---|---|---|---|
 | 21 | [Themes and Material 3](lessons/21-themes/README.md) | [Bilibili](https://www.bilibili.com/video/BV1LoUAzrEXM) · [YouTube](https://youtu.be/sVwas_rBi38) | [start](lessons/21-themes/start) · [final](lessons/21-themes/final) |
+| 22 | [Using pub packages](lessons/22-pub-packages/README.md) | [Bilibili](https://www.bilibili.com/video/BV1xTmUzUEv8) · [YouTube](https://youtu.be/cjmtZvYD8sc) | [start](lessons/22-pub-packages/start) · [final](lessons/22-pub-packages/final) |
 <!-- /lessons -->
 
 ## License
