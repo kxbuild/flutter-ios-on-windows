@@ -81,6 +81,7 @@ English: [README.md](README.md)
 |---|---|---|---|
 | 21 | [主题与配色](lessons/21-themes/README.zh.md) | [Bilibili](https://www.bilibili.com/video/BV1LoUAzrEXM) · [YouTube](https://youtu.be/sVwas_rBi38) | [start](lessons/21-themes/start) · [final](lessons/21-themes/final) |
 | 22 | [使用 pub 包](lessons/22-pub-packages/README.zh.md) | [Bilibili](https://www.bilibili.com/video/BV1xTmUzUEv8) · [YouTube](https://youtu.be/cjmtZvYD8sc) | [start](lessons/22-pub-packages/start) · [final](lessons/22-pub-packages/final) |
+| 23 | [Dart：异步编程](lessons/23-dart-async/README.zh.md) | [Bilibili](https://www.bilibili.com/video/BV1sEmXzoEzN) · [YouTube](https://youtu.be/2ay7eVG6QII) | [start](lessons/23-dart-async/start) · [final](lessons/23-dart-async/final) |
 <!-- /lessons -->
 
 ## 许可

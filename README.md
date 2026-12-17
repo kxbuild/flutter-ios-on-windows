@@ -81,6 +81,7 @@ To open a lesson's `start/` or `final/`: open the folder in VS Code, connect you
 |---|---|---|---|
 | 21 | [Themes and Material 3](lessons/21-themes/README.md) | [Bilibili](https://www.bilibili.com/video/BV1LoUAzrEXM) · [YouTube](https://youtu.be/sVwas_rBi38) | [start](lessons/21-themes/start) · [final](lessons/21-themes/final) |
 | 22 | [Using pub packages](lessons/22-pub-packages/README.md) | [Bilibili](https://www.bilibili.com/video/BV1xTmUzUEv8) · [YouTube](https://youtu.be/cjmtZvYD8sc) | [start](lessons/22-pub-packages/start) · [final](lessons/22-pub-packages/final) |
+| 23 | [Dart basics: async programming](lessons/23-dart-async/README.md) | [Bilibili](https://www.bilibili.com/video/BV1sEmXzoEzN) · [YouTube](https://youtu.be/2ay7eVG6QII) | [start](lessons/23-dart-async/start) · [final](lessons/23-dart-async/final) |
 <!-- /lessons -->
 
 ## License
